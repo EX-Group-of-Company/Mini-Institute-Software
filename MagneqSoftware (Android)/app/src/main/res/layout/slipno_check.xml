@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+             android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="339dp"
+            android:layout_alignStart="@+id/slipNoText_box"
+            android:layout_alignTop="@+id/textView2"
+            android:layout_alignEnd="@+id/slipNoText_box"
+            android:layout_alignBottom="@+id/slip_submit_btn"
+            android:layout_marginStart="-35dp"
+            android:layout_marginLeft="40sp"
+            android:layout_marginTop="-23dp"
+            android:layout_marginEnd="-30dp"
+            android:layout_marginRight="40sp"
+            android:layout_marginBottom="-51dp"
+            android:background="@drawable/background_shap"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="55dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="75dp"
+            android:layout_marginTop="135dp"
+            android:layout_marginEnd="77dp"
+            android:textColor="@color/black"
+            android:text="@string/interview_slip_no"
+            android:textAlignment="center"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginRight="21dp"/>
+
+        <EditText
+            android:id="@+id/slipNoText_box"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:layout_below="@+id/textView2"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="82dp"
+            android:layout_marginTop="52dp"
+            android:layout_marginEnd="66dp"
+            android:textColor="@color/black"
+            android:background="@drawable/customize_editext"
+            android:hint="@string/enter_your_slip_number"
+            android:inputType="number"
+            android:padding="10dp" />
+
+        <Button
+            android:id="@+id/slip_submit_btn"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/slipNoText_box"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="122dp"
+            android:layout_marginTop="48dp"
+            android:layout_marginEnd="109dp"
+            android:text="Submit" />
+
+        <Button
+            android:id="@+id/trackYourApplication"
+            android:layout_width="260dp"
+            android:layout_height="48dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="136dp"
+            android:layout_marginEnd="15dp"
+            android:layout_marginBottom="24dp"
+            android:text="@string/track_your_application" />
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="342dp"
+            android:layout_height="54dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@mipmap/magneq" />
+
+        <TextView
+            android:id="@+id/textviewStatus"
+            android:layout_width="239dp"
+            android:layout_height="29dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="53dp"
+            android:layout_marginBottom="87dp"
+            android:textAlignment="center"
+            android:textSize="11sp"
+
+            />
+
+
+    </RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

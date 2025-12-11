@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MagneqSoftware" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+            <item name="android:colorButtonNormal">@null</item>
+    <item name="materialButtonStyle">@style/Widget.AppCompat.Button</item>
+
+    </style>
+
+    <style name="Theme.MagneqSoftware" parent="Base.Theme.MagneqSoftware" />
+
+
+        <!-- Base application theme. -->
+        <style name="Base.Theme.Demo" parent="Theme.Material3.DayNight.NoActionBar">
+            <!-- Customize your light theme here. -->
+
+            <item name="colorPrimary">#1A237E</item>
+            <item name="colorPrimaryDark">#10154B</item>
+            <item name="colorAccent">#272A4E</item>
+        </style>
+
+        <style name="Theme.Demo" parent="Base.Theme.Demo" />
+
+</resources>

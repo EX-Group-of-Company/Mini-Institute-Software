@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/nav_course"
+        android:icon="@drawable/training"
+        android:title="Training" />
+    <item
+        android:id="@+id/nav_statting"
+        android:icon="@drawable/staffing"
+        android:title="Staffing" />
+    <item
+        android:id="@+id/nav_intership"
+        android:icon="@drawable/internship"
+        android:title="Internship" />
+    <item
+        android:id="@+id/nav_exam"
+        android:icon="@drawable/exam"
+        android:title="Exams" />
+    <item
+        android:id="@+id/nav_interview"
+        android:icon="@drawable/interview"
+        android:title="Interview" />
+
+<!--    <group-->
+<!--        android:id="@+id/more_option"-->
+<!--        android:checkableBehavior="single">-->
+
+<!--        <item android:title="More">-->
+<!--            <menu>-->
+<!--                <item-->
+<!--                    android:id="@+id/student_setting"-->
+<!--                    android:icon="@drawable/setting"-->
+<!--                    android:title="Settings" />-->
+<!--                <item-->
+<!--                    android:id="@+id/Student_contactus"-->
+<!--                    android:icon="@drawable/call"-->
+<!--                    android:title="Settings" />-->
+<!--                <item-->
+<!--                    android:id="@+id/student_logout"-->
+<!--                    android:icon="@drawable/logout"-->
+<!--                    android:title="Logout" />-->
+
+<!--            </menu>-->
+<!--        </item>-->
+
+<!--    </group>-->
+
+
+</menu>

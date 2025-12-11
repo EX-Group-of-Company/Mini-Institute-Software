@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginStart="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    android:padding="5sp"
+    android:background="@drawable/listbox"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:layout_marginTop="3sp"
+        android:id="@+id/Job_role"
+        android:layout_width="200sp"
+        android:textColor="@color/black"
+        android:layout_height="24sp"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:fontFamily="sans-serif-black"
+        android:text="Software Engineer"
+
+        />
+    <TextView
+        android:id="@+id/skills"
+        android:layout_width="40sp"
+        android:textColor="@color/black"
+        android:layout_height="17sp"
+        android:layout_below="@id/Job_role"
+        android:layout_marginTop="2sp"
+        android:textStyle="bold"
+        android:text="Skills:"
+        android:textSize="13sp"
+        />
+
+    <TextView
+        android:id="@+id/requrement_skills"
+        android:layout_width="232dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/Job_role"
+        android:textColor="@color/black"
+        android:layout_marginTop="2sp"
+        android:layout_toEndOf="@+id/skills"
+        android:fontFamily="sans-serif-condensed"
+        android:text="Java, css, Spring, hibernet"
+        android:textSize="13sp"
+        android:textStyle="normal" />
+
+    <TextView
+        android:id="@+id/datee"
+        android:layout_width="58sp"
+        android:layout_marginTop="10sp"
+        android:layout_height="17sp"
+        android:text="Applied Date:"
+        android:textSize="10.5sp"
+        android:layout_below="@id/skills"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:fontFamily="sans-serif-condensed"
+        />
+    <TextView
+        android:id="@+id/post_date"
+        android:layout_width="73sp"
+        android:layout_marginTop="10sp"
+        android:textColor="@color/black"
+        android:layout_height="17sp"
+        android:layout_below="@id/skills"
+        android:layout_toEndOf="@id/datee"
+
+        android:textStyle="normal"
+        android:text="12-09-2025"
+        android:textSize="11sp"
+        />
+
+
+    <TextView
+        android:id="@+id/date"
+        android:layout_width="83sp"
+        android:layout_height="17sp"
+        android:textColor="@color/black"
+        android:layout_below="@id/requrement_skills"
+        android:layout_toEndOf="@id/post_date"
+        android:text="Last Date Of Apply:"
+        android:layout_marginTop="10sp"
+        android:textSize="10.5sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-condensed"
+        />
+    <TextView
+        android:id="@+id/last_date_of_apply"
+        android:layout_width="70sp"
+        android:layout_height="15sp"
+        android:layout_below="@id/requrement_skills"
+        android:layout_toEndOf="@id/date"
+        android:layout_marginTop="10sp"
+        android:textColor="@color/black"
+        android:textStyle="normal"
+        android:text="12-10-2025"
+        android:textSize="11sp"
+        />
+
+   <Button
+        android:id="@+id/view_application"
+        android:layout_width="90sp"
+        android:layout_height="40sp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="9dp"
+        android:background="@drawable/button_apply"
+        android:text="View"
+        android:layout_marginTop="12sp"
+        android:textColor="@color/white" />
+
+
+</RelativeLayout>

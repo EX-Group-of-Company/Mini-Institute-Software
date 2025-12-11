@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">Magneq Software</string>
+    <string name="training">Training</string>
+    <string name="stafing">Stafing</string>
+    <string name="intership">Intership</string>
+    <string name="interview">Interview</string>
+    <string name="interview_slip_no">Interview Slip</string>
+    <string name="enter_your_slip_number">enter your slip number.</string>
+    <string name="track_your_application">Track Your Application</string>
+    <string name="headder_logo">headder logo</string>
+    <string name="file_name_123">file name 123</string>
+    <string name="send_application">send application</string>
+    <string name="click_to_upload">Click to upload</string>
+    <string name="upload_your_resume">Upload your resume:</string>
+    <string name="enter_your_email">enter your email.</string>
+    <string name="email">Email:</string>
+    <string name="enter_your_number">enter your number.</string>
+    <string name="mobile_number">Mobile number:</string>
+    <string name="enter_your_name">enter your name.</string>
+    <string name="name">Name:</string>
+    <string name="contact_information">Contact information</string>
+    <string name="software_engineer">Software Engineer</string>
+    <string name="register">Register</string>
+    <string name="login">Login</string>
+    <string name="back">Back</string>
+    <string name="i_agree_with_terms_conditions"><![CDATA[I agree with Terms & Conditions]]></string>
+    <string name="admin_page">Admin Page</string>
+
+    <string-array name="TypeList">
+        <item>Fresher</item>
+        <item>Experienced</item>
+    </string-array>
+
+    <!--    dropdown list of state-->
+    <string-array name="states_with_international">
+        <!-- International Option -->
+        <item>Select State</item>
+        <item>International</item>
+
+        <!-- Indian States -->
+        <item>Andhra Pradesh</item>
+        <item>Arunachal Pradesh</item>
+        <item>Assam</item>
+        <item>Bihar</item>
+        <item>Chhattisgarh</item>
+        <item>Goa</item>
+        <item>Gujarat</item>
+        <item>Haryana</item>
+        <item>Himachal Pradesh</item>
+        <item>Jharkhand</item>
+        <item>Karnataka</item>
+        <item>Kerala</item>
+        <item>Madhya Pradesh</item>
+        <item>Maharashtra</item>
+        <item>Manipur</item>
+        <item>Meghalaya</item>
+        <item>Mizoram</item>
+        <item>Nagaland</item>
+        <item>Odisha</item>
+        <item>Punjab</item>
+        <item>Rajasthan</item>
+        <item>Sikkim</item>
+        <item>Tamil Nadu</item>
+        <item>Telangana</item>
+        <item>Tripura</item>
+        <item>Uttar Pradesh</item>
+        <item>Uttarakhand</item>
+        <item>West Bengal</item>
+
+        <!-- Union Territories -->
+        <item>Andaman and Nicobar Islands</item>
+        <item>Chandigarh</item>
+        <item>Dadra and Nagar Haveli and Daman and Diu</item>
+        <item>Delhi</item>
+        <item>Jammu and Kashmir</item>
+        <item>Ladakh</item>
+        <item>Lakshadweep</item>
+        <item>Puducherry</item>
+
+    </string-array>
+    <string name="menu_open">Open</string>
+    <string name="menu_close">Close</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_profile">Profile</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="fresher_registration_form">Fresher Candidate Form</string>
+    <string name="slip_no">Slip No</string>
+    <string name="full_name">Full Name</string>
+    <string name="father_name">Father Name</string>
+    <string name="age">Age</string>
+    <string name="phone">Phone</string>
+    <string name="e_mail">E-Mail</string>
+    <string name="qualification">Qualification</string>
+    <string name="pg_yop">PG YOP</string>
+    <string name="pg_year">PG Year</string>
+    <string name="pg">PG %</string>
+    <string name="degree_yop">Degree YOP</string>
+    <string name="grad">Grad %</string>
+    <string name="inter_yop">Inter YOP</string>
+    <string name="inter">Inter %</string>
+    <string name="ssc_yop">SSC YOP</string>
+    <string name="ssc">SSC %</string>
+    <string name="college_name">College Name</string>
+    <string name="referred_by">Referred By</string>
+    <string name="submit">Submit</string>
+    <string name="experienced_candidate_form">Experienced Candidate Form</string>
+    <string name="total_exp">Total Exp</string>
+    <string name="relevant_exp">Relevant Exp</string>
+    <string name="current_ctc">Current CTC</string>
+    <string name="expected_ctc">Expected CTC</string>
+    <string name="mail_id">Mail ID</string>
+    <string name="company_name">Company Name</string>
+    <string name="current_company">Current Company</string>
+    <string name="technology">Technology</string>
+    <string name="skill_technology">Skill / Technology</string>
+    <string name="notice_period">Notice Period</string>
+    <string name="type">Type:</string>
+    <string name="slip_submit">Submit</string>
+
+
+</resources>
